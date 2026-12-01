@@ -9,7 +9,13 @@
   --sea: #0f1f45;
   --grid: #233a72;
   --axis: #8fa3d6;
-  --gold: #ffb703;
+  --gold: #f39a12;
+  /* SKP Maths Tuition brand colours */
+  --brand-blue: #1183c4;
+  --brand-navy: #014d9d;
+  --brand-green: #449731;
+  --brand-orange: #ef6014;
+  --brand-amber: #f39a12;
   --p0: #ff4d6d;
   --p1: #3ddcff;
   --good: #4ade80;
@@ -34,8 +40,10 @@ p { margin: 0 0 .8em; }
 a { color: var(--p1); }
 code { font-family: ui-monospace, "SF Mono", Consolas, monospace; }
 .muted { color: var(--muted); }
-.home-link { display: inline-block; margin-bottom: 10px; color: var(--muted); text-decoration: none; font-size: .95rem; }
-.home-link:hover { color: var(--text); }
+/* Home link: SKP Maths Tuition logo badge */
+.home-link { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 12px; padding: 4px 14px 4px 8px; border-radius: 999px; background: #fff; color: var(--brand-navy); font-weight: 700; text-decoration: none; font-size: .95rem; }
+.home-link::before { content: ""; width: 50px; height: 36px; background: url("logo.png") center / contain no-repeat; }
+.home-link:hover, .home-link:focus-visible { color: var(--brand-orange); }
 .panel { background: var(--panel); border-radius: var(--radius); padding: 18px; margin-bottom: 16px; }
 .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .spacer { flex: 1; }
@@ -46,7 +54,7 @@ button {
 }
 button:hover:not(:disabled) { filter: brightness(1.2); }
 button:disabled { opacity: .45; cursor: not-allowed; }
-button.primary { background: var(--p1); color: #062033; border-color: transparent; }
+button.primary { background: var(--brand-blue); color: #fff; font-weight: 700; border-color: transparent; }
 button.go { background: var(--good); color: #052e16; border-color: transparent; }
 input[type=text], select {
   font: inherit; background: #0a1430; color: var(--text);

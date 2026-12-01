@@ -62,7 +62,7 @@
   }
   button:hover:not(:disabled) { filter: brightness(1.2); }
   button:disabled { opacity: .45; cursor: not-allowed; }
-  button.primary { background: var(--p1); color: #062033; border-color: transparent; }
+  button.primary { background: #1183c4; color: #fff; font-weight: 700; border-color: transparent; }
   button.fire { background: var(--p0); color: #fff; border-color: transparent; }
   input[type=text], select {
     font: inherit;
@@ -143,8 +143,9 @@
   @media (max-width: 700px) { .boards-2 { grid-template-columns: 1fr; } }
   kbd { background: var(--panel-2); border-radius: 5px; padding: 0 6px; font-size: .85em; }
   [hidden] { display: none !important; }
-  .home-link { display: inline-block; margin-bottom: 10px; color: var(--muted); text-decoration: none; font-size: .95rem; }
-  .home-link:hover { color: var(--text); }
+  .home-link { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 12px; padding: 4px 14px 4px 8px; border-radius: 999px; background: #fff; color: #014d9d; font-weight: 700; text-decoration: none; font-size: .95rem; }
+  .home-link::before { content: ""; width: 50px; height: 36px; background: url("../shared/logo.png") center / contain no-repeat; }
+  .home-link:hover, .home-link:focus-visible { color: #ef6014; }
 </style>
 </head>
 <body>

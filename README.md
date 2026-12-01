@@ -115,4 +115,4 @@ General revision across every topic. Students choose **Easy, Medium or Hard** an
 
 Create a new folder (e.g. `my-new-game/`) containing an `index.html`, then add a card for it to the home page (`index.html`) and a row to the table above.
 
-Shared code lives in `shared/`: `theme.css` (colours, panels, buttons, grid styles) and `lines.js` (reading equations like `y = 2x + 1`, formatting fractions, and drawing coordinate grids). The newer games use these (`lines.js` also reads nth term rules like `4n + 3`); Laser Battleships is self-contained.
+Shared code lives in `shared/`: `logo.png` (the SKP Maths Tuition logo), `theme.css` (SKP brand colours, panels, buttons, grid styles, and the logo badge on each game's "All games" link) and `lines.js` (reading equations like `y = 2x + 1`, formatting fractions, and drawing coordinate grids). The newer games use these (`lines.js` also reads nth term rules like `4n + 3`); Laser Battleships is self-contained.
