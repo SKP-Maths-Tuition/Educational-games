@@ -6,7 +6,7 @@ A collection of free browser-based educational games. Each game is a self-contai
 
 Every game where students type answers has an **on-screen keypad**, so tablets and phones don't need their own keyboard, which can cover half the screen. Each game shows the keys it needs: `y =`, `x`, `/` and `.` for straight lines; `n` for sequences; `²` for brackets; `/` and a space key for mixed numbers; `.` and `−` for standard form. The keypad types into whichever answer box was last tapped and hides itself between questions. A physical keyboard still works, and "Use my keyboard instead" switches the keypad off on that device (remembered across all games). The code is in `shared/keypad.js`.
 
-The home page groups the games by topic. Students can tap topics on or off to build their own revision page (remembered on their device), and each card shows their best score in that game. **Copy a link to these topics** gives a link like `https://sirlegend123.github.io/Educational-games/?topics=fractions,standard-form` that opens with just those topics, handy for setting revision for a class. The topic names are `revision`, `arithmetic`, `primes`, `fractions`, `standard-form`, `expressions`, `equations`, `sequences` and `graphs`.
+The home page groups the games by topic. Students can tap topics on or off to build their own revision page (remembered on their device), and each card shows their best score in that game. **Copy a link to these topics** gives a link like `https://skp-maths-tuition.github.io/Educational-games/?topics=fractions,standard-form` that opens with just those topics, handy for setting revision for a class. The topic names are `revision`, `arithmetic`, `primes`, `fractions`, `standard-form`, `expressions`, `equations`, `sequences` and `graphs`.
 
 | Topic | Game | Skill | Players |
 | --- | --- | --- | --- |
@@ -109,7 +109,7 @@ General revision across every topic. Students choose **Easy, Medium or Hard** an
 
 1. In this repository on GitHub, open **Settings → Pages**.
 2. Under **Build and deployment**, set **Source** to *Deploy from a branch*, choose **main** and **/ (root)**, then press **Save**.
-3. After a minute or two, the site is live at `https://sirlegend123.github.io/Educational-games/`. Each game has its own link, e.g. `https://sirlegend123.github.io/Educational-games/laser-battleships/`.
+3. After a minute or two, the site is live at `https://skp-maths-tuition.github.io/Educational-games/`. Each game has its own link, e.g. `https://skp-maths-tuition.github.io/Educational-games/laser-battleships/`.
 
 ## Adding a new game
 
